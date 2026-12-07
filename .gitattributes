@@ -1,0 +1,5 @@
+# Keep the delivered CSVs and the generated Apps Script byte-exact.
+# Without this, core.autocrlf rewrites line endings and a clone on Linux/macOS
+# no longer reproduces out/*.csv byte for byte.
+*.csv -text
+*.gs -text

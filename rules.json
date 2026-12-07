@@ -1,0 +1,146 @@
+{
+  "name": "Pehla Kadam support-inbox intent rules",
+  "version": "1.0",
+  "description": "Rule-based exact-template matcher for the 200-message Pehla Kadam support file. All 200 messages collapse to 40 distinct templates after edge-noise stripping. Rules are applied in precedence order (first match wins) to resolve collisions such as money+debt vs course access.",
+  "precedence_order": [
+    "stop_messages",
+    "job_guarantee_question",
+    "refund_request",
+    "payment_failed",
+    "certificate_not_received",
+    "login_issue",
+    "course_access",
+    "price_question"
+  ],
+  "collision_notes": {
+    "after_certificate_will_companies_call_me": {
+      "templates": ["after certificate will companies call me"],
+      "n_messages": 5,
+      "collides_with": ["certificate_not_received", "job_guarantee_question"],
+      "resolution": "job_guarantee_question — 'companies call me' / job outcome signal overrides the word 'certificate'. Placed before certificate rule in precedence."
+    },
+    "money_debt_templates": {
+      "templates": [
+        "paisa kat gaya but course nahi khula",
+        "transaction failed twice amount gone help",
+        "upi se pay kiya amount deducted access nahi mila",
+        "i paid 249 but it shows payment pending"
+      ],
+      "n_messages": 12,
+      "collides_with": ["payment_failed", "course_access"],
+      "resolution": "payment_failed — money moved/pending makes it a money problem, not an access problem. Placed before course_access in precedence."
+    },
+    "module_3_locked_after_payment": {
+      "templates": ["module 3 locked even after payment"],
+      "n_messages": 6,
+      "collides_with": ["course_access", "payment_failed"],
+      "resolution": "course_access — no failed/debited money in the text, so treated as locked content."
+    }
+  },
+  "rules": [
+    {
+      "intent": "stop_messages",
+      "templates": [
+        "stop",
+        "mat bhejo message baar baar",
+        "please stop sending messages",
+        "remove my number",
+        "unsubscribe me"
+      ],
+      "n_messages": 33,
+      "reply_rule": "6",
+      "note": "STOP/unsubscribe/remove-my-number/mat-bhejo family. One-line unsubscribe confirmation only."
+    },
+    {
+      "intent": "job_guarantee_question",
+      "templates": [
+        "after certificate will companies call me",
+        "internship dilwaoge kya course ke baad",
+        "do you give placement guarantee",
+        "course ke baad job milegi kya",
+        "100 job guarantee hai na"
+      ],
+      "n_messages": 23,
+      "reply_rule": "4",
+      "note": "Job/placement/internship guarantees. Never promise a job; describe skills, certificate, practice."
+    },
+    {
+      "intent": "refund_request",
+      "templates": [
+        "please cancel my order and return my money",
+        "bought by mistake yesterday need refund",
+        "refund chahiye please galti se buy ho gaya",
+        "refund process kya hai 3 din pehle liya tha",
+        "i want refund course not useful"
+      ],
+      "n_messages": 26,
+      "reply_rule": "2",
+      "note": "Refunds/cancellations. Full refund within 7 days if under 30% watched; else no refund, offer course switch. Watch-% often missing from message -> ask rather than promise."
+    },
+    {
+      "intent": "payment_failed",
+      "templates": [
+        "payment failed but money debited from my account",
+        "paisa kat gaya but course nahi khula",
+        "transaction failed twice amount gone help",
+        "upi se pay kiya amount deducted access nahi mila",
+        "i paid 249 but it shows payment pending"
+      ],
+      "n_messages": 19,
+      "reply_rule": "1",
+      "note": "Payment failed with debit/pending. Auto-reversal 5-7 working days; ask UPI transaction ID; never promise instant refund."
+    },
+    {
+      "intent": "certificate_not_received",
+      "templates": [
+        "my certificate pdf never came after the final test",
+        "test pass kiya certificate kab milega",
+        "where is my certificate finished all modules",
+        "certificate download link not working",
+        "completed course but certificate nahi aaya"
+      ],
+      "n_messages": 24,
+      "reply_rule": "3",
+      "note": "Certificates issued within 24h of passing final test; name corrections 48h. Broken-download-link case (M049) has no policy rule -> answer conservatively and flag gap."
+    },
+    {
+      "intent": "login_issue",
+      "templates": [
+        "otp nahi aa raha login ke liye",
+        "cannot login says user not found",
+        "forgot password no reset email",
+        "login loop on my phone please fix",
+        "app me login karte hi logout ho jata hai"
+      ],
+      "n_messages": 25,
+      "reply_rule": "none",
+      "note": "Login/OTP/password issues. No specific reply rule in policy; draft politely under 60 words."
+    },
+    {
+      "intent": "course_access",
+      "templates": [
+        "module 3 locked even after payment",
+        "course khul nahi raha app me",
+        "where do i find my purchased course",
+        "audio missing in lesson 4",
+        "videos are not loading"
+      ],
+      "n_messages": 16,
+      "reply_rule": "none",
+      "note": "Can't access course/content. No specific reply rule in policy; draft politely under 60 words."
+    },
+    {
+      "intent": "price_question",
+      "templates": [
+        "price kya hai spoken english ka",
+        "student discount milega",
+        "is there any discount code",
+        "data analytics course itna mehenga kyun hai",
+        "emi option hai kya 1499 wale course pe"
+      ],
+      "n_messages": 34,
+      "reply_rule": "5",
+      "note": "Prices/discounts/EMI. Rs 249 per course; Data Analytics Pro Rs 1,499; no discount codes; EMI not available."
+    }
+  ]
+}

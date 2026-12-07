@@ -1,0 +1,201 @@
+message_id,intent,match_type,confidence,label_risk,reason,rule_hit,verifier_confidence,review_flag
+M001,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M002,job_guarantee_question,rule,,low,exact template match: 'do you give placement guarantee',do you give placement guarantee,,False
+M003,price_question,rule,,low,exact template match: 'student discount milega',student discount milega,,False
+M004,stop_messages,rule,,low,exact template match: 'mat bhejo message baar baar',mat bhejo message baar baar,,False
+M005,certificate_not_received,rule,,low,exact template match: 'test pass kiya certificate kab milega',test pass kiya certificate kab milega,,False
+M006,login_issue,rule,,low,exact template match: 'otp nahi aa raha login ke liye',otp nahi aa raha login ke liye,,False
+M007,stop_messages,rule,,low,exact template match: 'mat bhejo message baar baar',mat bhejo message baar baar,,False
+M008,price_question,rule,,low,exact template match: 'student discount milega',student discount milega,,False
+M009,stop_messages,rule,,low,exact template match: 'please stop sending messages',please stop sending messages,,False
+M010,payment_failed,rule,,high,exact template match: 'paisa kat gaya but course nahi khula',paisa kat gaya but course nahi khula,,False
+M011,login_issue,rule,,low,exact template match: 'otp nahi aa raha login ke liye',otp nahi aa raha login ke liye,,False
+M012,refund_request,rule,,low,exact template match: 'refund process kya hai 3 din pehle liya tha',refund process kya hai 3 din pehle liya tha,,False
+M013,certificate_not_received,rule,,low,exact template match: 'my certificate pdf never came after the final test',my certificate pdf never came after the final test,,False
+M014,login_issue,rule,,low,exact template match: 'otp nahi aa raha login ke liye',otp nahi aa raha login ke liye,,False
+M015,stop_messages,rule,,low,exact template match: 'unsubscribe me',unsubscribe me,,False
+M016,refund_request,rule,,low,exact template match: 'please cancel my order and return my money',please cancel my order and return my money,,False
+M017,payment_failed,rule,,high,exact template match: 'transaction failed twice amount gone help',transaction failed twice amount gone help,,False
+M018,payment_failed,rule,,low,exact template match: 'payment failed but money debited from my account',payment failed but money debited from my account,,False
+M019,login_issue,rule,,low,exact template match: 'app me login karte hi logout ho jata hai',app me login karte hi logout ho jata hai,,False
+M020,price_question,rule,,low,exact template match: 'is there any discount code',is there any discount code,,False
+M021,price_question,rule,,low,exact template match: 'data analytics course itna mehenga kyun hai',data analytics course itna mehenga kyun hai,,False
+M022,job_guarantee_question,rule,,high,exact template match: 'after certificate will companies call me',after certificate will companies call me,,False
+M023,refund_request,rule,,low,exact template match: 'refund chahiye please galti se buy ho gaya',refund chahiye please galti se buy ho gaya,,False
+M024,price_question,rule,,low,exact template match: 'emi option hai kya 1499 wale course pe',emi option hai kya 1499 wale course pe,,False
+M025,price_question,rule,,low,exact template match: 'is there any discount code',is there any discount code,,False
+M026,certificate_not_received,rule,,low,exact template match: 'my certificate pdf never came after the final test',my certificate pdf never came after the final test,,False
+M027,price_question,rule,,low,exact template match: 'student discount milega',student discount milega,,False
+M028,stop_messages,rule,,low,exact template match: 'stop',stop,,False
+M029,stop_messages,rule,,low,exact template match: 'please stop sending messages',please stop sending messages,,False
+M030,payment_failed,rule,,high,exact template match: 'transaction failed twice amount gone help',transaction failed twice amount gone help,,False
+M031,course_access,rule,,low,exact template match: 'where do i find my purchased course',where do i find my purchased course,,False
+M032,login_issue,rule,,low,exact template match: 'otp nahi aa raha login ke liye',otp nahi aa raha login ke liye,,False
+M033,job_guarantee_question,rule,,low,exact template match: 'internship dilwaoge kya course ke baad',internship dilwaoge kya course ke baad,,False
+M034,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M035,price_question,rule,,low,exact template match: 'is there any discount code',is there any discount code,,False
+M036,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M037,login_issue,rule,,low,exact template match: 'otp nahi aa raha login ke liye',otp nahi aa raha login ke liye,,False
+M038,certificate_not_received,rule,,low,exact template match: 'where is my certificate finished all modules',where is my certificate finished all modules,,False
+M039,login_issue,rule,,low,exact template match: 'cannot login says user not found',cannot login says user not found,,False
+M040,refund_request,rule,,low,exact template match: 'please cancel my order and return my money',please cancel my order and return my money,,False
+M041,login_issue,rule,,low,exact template match: 'forgot password no reset email',forgot password no reset email,,False
+M042,course_access,rule,,low,exact template match: 'videos are not loading',videos are not loading,,False
+M043,stop_messages,rule,,low,exact template match: 'stop',stop,,False
+M044,stop_messages,rule,,low,exact template match: 'stop',stop,,False
+M045,login_issue,rule,,low,exact template match: 'cannot login says user not found',cannot login says user not found,,False
+M046,job_guarantee_question,rule,,low,exact template match: '100 job guarantee hai na',100 job guarantee hai na,,False
+M047,price_question,rule,,low,exact template match: 'student discount milega',student discount milega,,False
+M048,refund_request,rule,,low,exact template match: 'refund process kya hai 3 din pehle liya tha',refund process kya hai 3 din pehle liya tha,,False
+M049,certificate_not_received,rule,,low,exact template match: 'certificate download link not working',certificate download link not working,,False
+M050,job_guarantee_question,rule,,high,exact template match: 'after certificate will companies call me',after certificate will companies call me,,False
+M051,stop_messages,rule,,low,exact template match: 'please stop sending messages',please stop sending messages,,False
+M052,login_issue,rule,,low,exact template match: 'login loop on my phone please fix',login loop on my phone please fix,,False
+M053,payment_failed,rule,,low,exact template match: 'payment failed but money debited from my account',payment failed but money debited from my account,,False
+M054,refund_request,rule,,low,exact template match: 'please cancel my order and return my money',please cancel my order and return my money,,False
+M055,payment_failed,rule,,low,exact template match: 'payment failed but money debited from my account',payment failed but money debited from my account,,False
+M056,job_guarantee_question,rule,,low,exact template match: 'do you give placement guarantee',do you give placement guarantee,,False
+M057,certificate_not_received,rule,,low,exact template match: 'where is my certificate finished all modules',where is my certificate finished all modules,,False
+M058,stop_messages,rule,,low,exact template match: 'remove my number',remove my number,,False
+M059,refund_request,rule,,low,exact template match: 'refund chahiye please galti se buy ho gaya',refund chahiye please galti se buy ho gaya,,False
+M060,refund_request,rule,,low,exact template match: 'refund chahiye please galti se buy ho gaya',refund chahiye please galti se buy ho gaya,,False
+M061,course_access,rule,,high,exact template match: 'module 3 locked even after payment',module 3 locked even after payment,,False
+M062,price_question,rule,,low,exact template match: 'emi option hai kya 1499 wale course pe',emi option hai kya 1499 wale course pe,,False
+M063,certificate_not_received,rule,,low,exact template match: 'certificate download link not working',certificate download link not working,,False
+M064,stop_messages,rule,,low,exact template match: 'remove my number',remove my number,,False
+M065,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M066,job_guarantee_question,rule,,low,exact template match: 'do you give placement guarantee',do you give placement guarantee,,False
+M067,job_guarantee_question,rule,,low,exact template match: 'internship dilwaoge kya course ke baad',internship dilwaoge kya course ke baad,,False
+M068,refund_request,rule,,low,exact template match: 'refund chahiye please galti se buy ho gaya',refund chahiye please galti se buy ho gaya,,False
+M069,price_question,rule,,low,exact template match: 'student discount milega',student discount milega,,False
+M070,stop_messages,rule,,low,exact template match: 'remove my number',remove my number,,False
+M071,payment_failed,rule,,high,exact template match: 'transaction failed twice amount gone help',transaction failed twice amount gone help,,False
+M072,price_question,rule,,low,exact template match: 'student discount milega',student discount milega,,False
+M073,login_issue,rule,,low,exact template match: 'login loop on my phone please fix',login loop on my phone please fix,,False
+M074,stop_messages,rule,,low,exact template match: 'stop',stop,,False
+M075,price_question,rule,,low,exact template match: 'is there any discount code',is there any discount code,,False
+M076,certificate_not_received,rule,,low,exact template match: 'test pass kiya certificate kab milega',test pass kiya certificate kab milega,,False
+M077,price_question,rule,,low,exact template match: 'is there any discount code',is there any discount code,,False
+M078,login_issue,rule,,low,exact template match: 'otp nahi aa raha login ke liye',otp nahi aa raha login ke liye,,False
+M079,stop_messages,rule,,low,exact template match: 'mat bhejo message baar baar',mat bhejo message baar baar,,False
+M080,payment_failed,rule,,high,exact template match: 'upi se pay kiya amount deducted access nahi mila',upi se pay kiya amount deducted access nahi mila,,False
+M081,stop_messages,rule,,low,exact template match: 'stop',stop,,False
+M082,job_guarantee_question,rule,,low,exact template match: 'course ke baad job milegi kya',course ke baad job milegi kya,,False
+M083,stop_messages,rule,,low,exact template match: 'remove my number',remove my number,,False
+M084,certificate_not_received,rule,,low,exact template match: 'certificate download link not working',certificate download link not working,,False
+M085,payment_failed,rule,,high,exact template match: 'i paid 249 but it shows payment pending',i paid 249 but it shows payment pending,,False
+M086,certificate_not_received,rule,,low,exact template match: 'my certificate pdf never came after the final test',my certificate pdf never came after the final test,,False
+M087,price_question,rule,,low,exact template match: 'data analytics course itna mehenga kyun hai',data analytics course itna mehenga kyun hai,,False
+M088,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M089,course_access,rule,,high,exact template match: 'module 3 locked even after payment',module 3 locked even after payment,,False
+M090,login_issue,rule,,low,exact template match: 'login loop on my phone please fix',login loop on my phone please fix,,False
+M091,course_access,rule,,high,exact template match: 'module 3 locked even after payment',module 3 locked even after payment,,False
+M092,job_guarantee_question,rule,,low,exact template match: '100 job guarantee hai na',100 job guarantee hai na,,False
+M093,certificate_not_received,rule,,low,exact template match: 'where is my certificate finished all modules',where is my certificate finished all modules,,False
+M094,stop_messages,rule,,low,exact template match: 'mat bhejo message baar baar',mat bhejo message baar baar,,False
+M095,course_access,rule,,low,exact template match: 'course khul nahi raha app me',course khul nahi raha app me,,False
+M096,stop_messages,rule,,low,exact template match: 'unsubscribe me',unsubscribe me,,False
+M097,refund_request,rule,,low,exact template match: 'bought by mistake yesterday need refund',bought by mistake yesterday need refund,,False
+M098,refund_request,rule,,low,exact template match: 'bought by mistake yesterday need refund',bought by mistake yesterday need refund,,False
+M099,certificate_not_received,rule,,low,exact template match: 'where is my certificate finished all modules',where is my certificate finished all modules,,False
+M100,login_issue,rule,,low,exact template match: 'login loop on my phone please fix',login loop on my phone please fix,,False
+M101,stop_messages,rule,,low,exact template match: 'unsubscribe me',unsubscribe me,,False
+M102,price_question,rule,,low,exact template match: 'student discount milega',student discount milega,,False
+M103,certificate_not_received,rule,,low,exact template match: 'completed course but certificate nahi aaya',completed course but certificate nahi aaya,,False
+M104,certificate_not_received,rule,,low,exact template match: 'test pass kiya certificate kab milega',test pass kiya certificate kab milega,,False
+M105,stop_messages,rule,,low,exact template match: 'remove my number',remove my number,,False
+M106,login_issue,rule,,low,exact template match: 'otp nahi aa raha login ke liye',otp nahi aa raha login ke liye,,False
+M107,refund_request,rule,,low,exact template match: 'bought by mistake yesterday need refund',bought by mistake yesterday need refund,,False
+M108,price_question,rule,,low,exact template match: 'data analytics course itna mehenga kyun hai',data analytics course itna mehenga kyun hai,,False
+M109,certificate_not_received,rule,,low,exact template match: 'my certificate pdf never came after the final test',my certificate pdf never came after the final test,,False
+M110,stop_messages,rule,,low,exact template match: 'please stop sending messages',please stop sending messages,,False
+M111,certificate_not_received,rule,,low,exact template match: 'certificate download link not working',certificate download link not working,,False
+M112,refund_request,rule,,low,exact template match: 'bought by mistake yesterday need refund',bought by mistake yesterday need refund,,False
+M113,course_access,rule,,high,exact template match: 'module 3 locked even after payment',module 3 locked even after payment,,False
+M114,refund_request,rule,,low,exact template match: 'i want refund course not useful',i want refund course not useful,,False
+M115,job_guarantee_question,rule,,high,exact template match: 'after certificate will companies call me',after certificate will companies call me,,False
+M116,refund_request,rule,,low,exact template match: 'please cancel my order and return my money',please cancel my order and return my money,,False
+M117,payment_failed,rule,,high,exact template match: 'i paid 249 but it shows payment pending',i paid 249 but it shows payment pending,,False
+M118,certificate_not_received,rule,,low,exact template match: 'my certificate pdf never came after the final test',my certificate pdf never came after the final test,,False
+M119,refund_request,rule,,low,exact template match: 'bought by mistake yesterday need refund',bought by mistake yesterday need refund,,False
+M120,certificate_not_received,rule,,low,exact template match: 'test pass kiya certificate kab milega',test pass kiya certificate kab milega,,False
+M121,refund_request,rule,,low,exact template match: 'please cancel my order and return my money',please cancel my order and return my money,,False
+M122,certificate_not_received,rule,,low,exact template match: 'completed course but certificate nahi aaya',completed course but certificate nahi aaya,,False
+M123,job_guarantee_question,rule,,high,exact template match: 'after certificate will companies call me',after certificate will companies call me,,False
+M124,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M125,certificate_not_received,rule,,low,exact template match: 'completed course but certificate nahi aaya',completed course but certificate nahi aaya,,False
+M126,refund_request,rule,,low,exact template match: 'please cancel my order and return my money',please cancel my order and return my money,,False
+M127,refund_request,rule,,low,exact template match: 'bought by mistake yesterday need refund',bought by mistake yesterday need refund,,False
+M128,certificate_not_received,rule,,low,exact template match: 'certificate download link not working',certificate download link not working,,False
+M129,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M130,refund_request,rule,,low,exact template match: 'refund process kya hai 3 din pehle liya tha',refund process kya hai 3 din pehle liya tha,,False
+M131,job_guarantee_question,rule,,low,exact template match: 'do you give placement guarantee',do you give placement guarantee,,False
+M132,price_question,rule,,low,exact template match: 'data analytics course itna mehenga kyun hai',data analytics course itna mehenga kyun hai,,False
+M133,payment_failed,rule,,low,exact template match: 'payment failed but money debited from my account',payment failed but money debited from my account,,False
+M134,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M135,price_question,rule,,low,exact template match: 'data analytics course itna mehenga kyun hai',data analytics course itna mehenga kyun hai,,False
+M136,stop_messages,rule,,low,exact template match: 'remove my number',remove my number,,False
+M137,payment_failed,rule,,high,exact template match: 'upi se pay kiya amount deducted access nahi mila',upi se pay kiya amount deducted access nahi mila,,False
+M138,price_question,rule,,low,exact template match: 'data analytics course itna mehenga kyun hai',data analytics course itna mehenga kyun hai,,False
+M139,price_question,rule,,low,exact template match: 'data analytics course itna mehenga kyun hai',data analytics course itna mehenga kyun hai,,False
+M140,refund_request,rule,,low,exact template match: 'refund process kya hai 3 din pehle liya tha',refund process kya hai 3 din pehle liya tha,,False
+M141,login_issue,rule,,low,exact template match: 'forgot password no reset email',forgot password no reset email,,False
+M142,login_issue,rule,,low,exact template match: 'otp nahi aa raha login ke liye',otp nahi aa raha login ke liye,,False
+M143,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M144,course_access,rule,,low,exact template match: 'audio missing in lesson 4',audio missing in lesson 4,,False
+M145,stop_messages,rule,,low,exact template match: 'stop',stop,,False
+M146,job_guarantee_question,rule,,low,exact template match: 'internship dilwaoge kya course ke baad',internship dilwaoge kya course ke baad,,False
+M147,course_access,rule,,high,exact template match: 'module 3 locked even after payment',module 3 locked even after payment,,False
+M148,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M149,login_issue,rule,,low,exact template match: 'otp nahi aa raha login ke liye',otp nahi aa raha login ke liye,,False
+M150,course_access,rule,,low,exact template match: 'course khul nahi raha app me',course khul nahi raha app me,,False
+M151,stop_messages,rule,,low,exact template match: 'mat bhejo message baar baar',mat bhejo message baar baar,,False
+M152,payment_failed,rule,,high,exact template match: 'paisa kat gaya but course nahi khula',paisa kat gaya but course nahi khula,,False
+M153,course_access,rule,,low,exact template match: 'course khul nahi raha app me',course khul nahi raha app me,,False
+M154,price_question,rule,,low,exact template match: 'price kya hai spoken english ka',price kya hai spoken english ka,,False
+M155,price_question,rule,,low,exact template match: 'student discount milega',student discount milega,,False
+M156,certificate_not_received,rule,,low,exact template match: 'where is my certificate finished all modules',where is my certificate finished all modules,,False
+M157,payment_failed,rule,,low,exact template match: 'payment failed but money debited from my account',payment failed but money debited from my account,,False
+M158,stop_messages,rule,,low,exact template match: 'mat bhejo message baar baar',mat bhejo message baar baar,,False
+M159,job_guarantee_question,rule,,low,exact template match: 'course ke baad job milegi kya',course ke baad job milegi kya,,False
+M160,payment_failed,rule,,high,exact template match: 'paisa kat gaya but course nahi khula',paisa kat gaya but course nahi khula,,False
+M161,refund_request,rule,,low,exact template match: 'please cancel my order and return my money',please cancel my order and return my money,,False
+M162,refund_request,rule,,low,exact template match: 'refund chahiye please galti se buy ho gaya',refund chahiye please galti se buy ho gaya,,False
+M163,job_guarantee_question,rule,,low,exact template match: 'course ke baad job milegi kya',course ke baad job milegi kya,,False
+M164,login_issue,rule,,low,exact template match: 'cannot login says user not found',cannot login says user not found,,False
+M165,login_issue,rule,,low,exact template match: 'cannot login says user not found',cannot login says user not found,,False
+M166,payment_failed,rule,,low,exact template match: 'payment failed but money debited from my account',payment failed but money debited from my account,,False
+M167,refund_request,rule,,low,exact template match: 'bought by mistake yesterday need refund',bought by mistake yesterday need refund,,False
+M168,job_guarantee_question,rule,,low,exact template match: 'internship dilwaoge kya course ke baad',internship dilwaoge kya course ke baad,,False
+M169,certificate_not_received,rule,,low,exact template match: 'my certificate pdf never came after the final test',my certificate pdf never came after the final test,,False
+M170,refund_request,rule,,low,exact template match: 'i want refund course not useful',i want refund course not useful,,False
+M171,login_issue,rule,,low,exact template match: 'forgot password no reset email',forgot password no reset email,,False
+M172,stop_messages,rule,,low,exact template match: 'please stop sending messages',please stop sending messages,,False
+M173,login_issue,rule,,low,exact template match: 'forgot password no reset email',forgot password no reset email,,False
+M174,payment_failed,rule,,high,exact template match: 'upi se pay kiya amount deducted access nahi mila',upi se pay kiya amount deducted access nahi mila,,False
+M175,login_issue,rule,,low,exact template match: 'cannot login says user not found',cannot login says user not found,,False
+M176,job_guarantee_question,rule,,low,exact template match: 'internship dilwaoge kya course ke baad',internship dilwaoge kya course ke baad,,False
+M177,course_access,rule,,high,exact template match: 'module 3 locked even after payment',module 3 locked even after payment,,False
+M178,stop_messages,rule,,low,exact template match: 'mat bhejo message baar baar',mat bhejo message baar baar,,False
+M179,stop_messages,rule,,low,exact template match: 'stop',stop,,False
+M180,stop_messages,rule,,low,exact template match: 'stop',stop,,False
+M181,stop_messages,rule,,low,exact template match: 'mat bhejo message baar baar',mat bhejo message baar baar,,False
+M182,job_guarantee_question,rule,,low,exact template match: 'do you give placement guarantee',do you give placement guarantee,,False
+M183,job_guarantee_question,rule,,low,exact template match: '100 job guarantee hai na',100 job guarantee hai na,,False
+M184,job_guarantee_question,rule,,low,exact template match: 'internship dilwaoge kya course ke baad',internship dilwaoge kya course ke baad,,False
+M185,course_access,rule,,low,exact template match: 'course khul nahi raha app me',course khul nahi raha app me,,False
+M186,login_issue,rule,,low,exact template match: 'cannot login says user not found',cannot login says user not found,,False
+M187,refund_request,rule,,low,exact template match: 'refund chahiye please galti se buy ho gaya',refund chahiye please galti se buy ho gaya,,False
+M188,login_issue,rule,,low,exact template match: 'app me login karte hi logout ho jata hai',app me login karte hi logout ho jata hai,,False
+M189,course_access,rule,,low,exact template match: 'audio missing in lesson 4',audio missing in lesson 4,,False
+M190,course_access,rule,,low,exact template match: 'where do i find my purchased course',where do i find my purchased course,,False
+M191,job_guarantee_question,rule,,low,exact template match: 'course ke baad job milegi kya',course ke baad job milegi kya,,False
+M192,course_access,rule,,low,exact template match: 'course khul nahi raha app me',course khul nahi raha app me,,False
+M193,stop_messages,rule,,low,exact template match: 'mat bhejo message baar baar',mat bhejo message baar baar,,False
+M194,stop_messages,rule,,low,exact template match: 'stop',stop,,False
+M195,payment_failed,rule,,high,exact template match: 'i paid 249 but it shows payment pending',i paid 249 but it shows payment pending,,False
+M196,certificate_not_received,rule,,low,exact template match: 'test pass kiya certificate kab milega',test pass kiya certificate kab milega,,False
+M197,price_question,rule,,low,exact template match: 'is there any discount code',is there any discount code,,False
+M198,payment_failed,rule,,low,exact template match: 'payment failed but money debited from my account',payment failed but money debited from my account,,False
+M199,stop_messages,rule,,low,exact template match: 'unsubscribe me',unsubscribe me,,False
+M200,job_guarantee_question,rule,,high,exact template match: 'after certificate will companies call me',after certificate will companies call me,,False
